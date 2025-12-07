@@ -1,0 +1,3 @@
+sqlalchemy #ORM para mapear tablas a clases
+psycopg2 #driver para PostgreSQL
+pytest #framework de pruebas unitarias.

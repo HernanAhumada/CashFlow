@@ -1,0 +1,1 @@
+docker exec -it postgres_cashflow psql -U hernan -d cashflow_db
